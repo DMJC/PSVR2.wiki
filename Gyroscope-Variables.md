@@ -4,6 +4,9 @@ These values are populated by sending interrupt requests to interface 8 on the h
 
 |Location | Description | Purpose/Notes |
 |---|---|---|
+| 0 | Video In | Tracks if the headset is Receiving Video Input | 
+| 1 | Head | Tracks if the headset is on your Head or not |
+| 2 | Button | Tracks if the headset button is pressed |
 | 32-33 | Unknown | Test |
 | 34-35 | Timer Value | Test |
 | 36-37 | Pitch Up/Down | Test |
