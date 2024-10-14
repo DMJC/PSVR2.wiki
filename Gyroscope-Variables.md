@@ -24,7 +24,7 @@ These values are populated by sending interrupt requests to interface 8 on the h
 | 48-49 | -9000 - +9000| Timer Value | Increments every 0.01 seconds |
 | 50-51 | ~200 - ~2000 | Unknown | Seems to be a randomly rapidly changing Value, need to investigate. |
 | 52-53 | -32767 - 32767 | Rapidly Changing Value | Likely tracks a state |
-| 54-55 | Unknown Value | Test |
+| 54-55 | 0 or 1 | Rapidly switching between 1 and 0 | Likely tracks a state |
 | 56-57 | Unknown Value | Test |
 | 58-59 | Counter Value | Decrements |
 | 60-61 | Pitch up/Down | Test |
