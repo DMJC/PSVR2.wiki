@@ -14,8 +14,8 @@ These values are populated by sending interrupt requests to interface 8 on the h
 |---|---|---|
 | 32-33 | Unknown | Test |
 | 34-35 | Timer Value | Test |
-| 36-37 | Pitch Up/Down | Test |
-| 38-39 | Roll Left/Right | Test |
+| 36-37 | -9000 - +9000 | Pitch Up/Down | Up is Positive Down is Negative |
+| 38-39 | -9000 - +9000 | Roll Left/Right | Left is Negative, Right is positive. |
 | 40-41 | Zero Value | Test |
 |**Acceleration Values**|
 | 42-43 | Accel | Test |
