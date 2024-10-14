@@ -34,9 +34,9 @@ These values are populated by sending interrupt requests to interface 8 on the h
 | 68-69 | -9000 - +9000 | Accel Pitch | Tracks Acceleration of Pitch Change |
 | 70-71 | -9000 - +9000 | Accel Yaw Left/Right | Tracks Acceleration of Yaw Left/Right |
 | 72-73 | +32767 - -32767 | Timer Value | Decrements at 0.01 Seconds
-| 74-75 | Static Value of 0 | Likely tracks a state or end of group |
+| 74-75 | Rapid Numbers | Seems to be a randomly rapidly changing Value, need to investigate. (might be part of 72-73) |
 | 76-77 | Counter Fast | Increments quickly |
-| 78-79 | Unknown | Test |
+| 78-79 | | | Unknown | 
 | 80-81 | Unknown | Test |
 | 82-83 | Unknown | Test |
 | 84-85 | Pitch Up/Down | Test |
