@@ -18,9 +18,9 @@ These values are populated by sending interrupt requests to interface 8 on the h
 | 38-39 | -9000 - +9000 | Roll Left/Right | Left is Negative, Right is positive. |
 | 40-41 | -9000 - +9000 | Upright/Upside Down | Forward is 9000, Up/Down are 0, Upside Down is -9000 |
 |**Acceleration Values**|
-| 42-43 | Accel | Test | |
-| 44-45 | Unknown | Test | |
-| 46-47 | Unknown | Test | |
+| 42-43 | -9000 - +9000 | Accel Roll | Left is -ve Right is +ve, Measures speed of change |
+| 44-45 | -9000 - +9000 | Accel Pitch | Up is -ve down is +ve, Measures speed of change. |
+| 46-47 | -9000 - +9000 | Accel Left/Right | Left is +ve Right is -ve Measures speed of change |
 | 48-49 | Counter Value | Decrements | |
 | 50-51 | Unknown | Test |
 | 52-53 | Static Value of 1 | Likely tracks a state |
