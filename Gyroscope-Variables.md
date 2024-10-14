@@ -3,68 +3,25 @@
 |Location | Description | Purpose/Notes |
 |---|---|---|
 | 32-33 | Unknown | Test |
-|---|---|---|
 | 34-35 | Unknown | Test |
-|---|---|---|
 | 36-37 | Unknown | Test |
-|---|---|---|
 | 38-39 | Unknown | Test |
-|---|---|---|
 | 40-41 | Unknown | Test |
-|---|---|---|
 | 42-43 | Unknown | Test |
-|---|---|---|
 | 44-45 | Unknown | Test |
-|---|---|---|
 | 46-47 | Unknown | Test |
-|---|---|---|
 | 48-49 | Unknown | Test |
-|---|---|---|
 | 50-51 | Unknown | Test |
-|---|---|---|
-|---|---|---|
-| 42-43 | Unknown | Test |
-|---|---|---|
-| 44-45 | Unknown | Test |
-|---|---|---|
-| 46-47 | Unknown | Test |
-|---|---|---|
-| 48-49 | Unknown | Test |
-|---|---|---|
-| 50-51 | Unknown | Test |
-|---|---|---|
-|---|---|---|
-| 42-43 | Unknown | Test |
-|---|---|---|
-| 44-45 | Unknown | Test |
-|---|---|---|
-| 46-47 | Unknown | Test |
-|---|---|---|
-| 48-49 | Unknown | Test |
-|---|---|---|
-| 50-51 | Unknown | Test |
-|---|---|---|
 | 52-53 | Unknown | Test |
-|---|---|---|
 | 54-55 | Unknown | Test |
-|---|---|---|
 | 56-57 | Unknown | Test |
-|---|---|---|
 | 58-59 | Unknown | Test |
-|---|---|---|
 | 60-61 | Unknown | Test |
-|---|---|---|
-|---|---|---|
 | 62-63 | Unknown | Test |
-|---|---|---|
 | 64-65 | Unknown | Test |
-|---|---|---|
 | 66-67 | Unknown | Test |
-|---|---|---|
 | 68-69 | Unknown | Test |
-|---|---|---|
 | 70-71 | Unknown | Test |
-|---|---|---|
 | 72-73 | Unknown | Test |
 |---|---|---|
 | 74-75 | Unknown | Test |
