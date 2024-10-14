@@ -27,8 +27,8 @@ These values are populated by sending interrupt requests to interface 8 on the h
 | 54-55 | 0 or 1 | Rapidly switching between 1 and 0 | Likely tracks a state |
 | 56-57 | -32767 - +32767 | Random Value |
 | 58-59 | -32767 - +32767 | Counter Value | Increments every 0.1 seconds|
-| 60-61 | Pitch up/Down | Test |
-| 62-63 | Roll Left/Right | Test |
+| 60-61 | -9000 - +9000 | Pitch Up/Down | Up in any direction is positive, straight up is 9000, down in any direction is negative |
+| 62-63 | -9000 - +9000 | Roll Left/Right | Roll Left/Right in any direction, left -9000, right +9000, up is 0 down is 0.  |
 | 64-65 | Looking Up/Back | Negative when you look up further than 90 degrees |
 | 66-67 | Static Value of 0 | Likely tracks a state or end of group |
 | 68-69 | Accel Pitch | Tracks Acceleration of Pitch Change |
