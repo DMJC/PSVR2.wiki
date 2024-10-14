@@ -10,26 +10,26 @@ These values are populated by sending interrupt requests to interface 8 on the h
 | 2 | 0 or 1 (1 is on) | Button | Tracks if the headset button is pressed |
 
 
-These values are stored in 24 byte offsets. Each block of 24 is a complete set of sensor data. The system likely averages the data points.
+These values are stored in 24 byte offsets. Each block of 24 is a complete set of sensor data. There are 4 sets of sample data in a standard 155 byte array. The system likely averages the data points. The 
 
 ## Axis/Accelerometer Values
 |Location | Values/Range | Description | Purpose/Notes |
 |---|---|---|---|
-| 32-33 | Unknown | Test | |
+| 30-31 | 0 or 1 | Rapidly switching between 1 and 0 | Likely an Index Value |
+| 32-33 | -32767 - +32767 | Random Value |
 | 34-35 | -9000 - +9000 | Timer Value | Increments every 0.1 seconds |
-| 36-37 | -9000 - +9000 | Pitch Up/Down | Up is Positive Down is Negative |
+| 36-37 | -9000 - +9000 | Pitch Up/Down | Up in any direction is positive, straight up is 9000, down in any direction is negative |
 | 38-39 | -9000 - +9000 | Roll Left/Right | Left is Negative, Right is positive. |
 | 40-41 | -9000 - +9000 | Upright/Upside Down | Forward is 9000, Up/Down are 0, Upside Down is -9000 |
-|**Acceleration Values**|
 | 42-43 | -9000 - +9000 | Accel Roll | Left is -ve Right is +ve, Measures speed of change |
 | 44-45 | -9000 - +9000 | Accel Pitch | Up is -ve down is +ve, Measures speed of change. |
 | 46-47 | -9000 - +9000 | Accel Left/Right | Left is +ve Right is -ve Measures speed of change |
 | 48-49 | -9000 - +9000| Timer Value | Increments every 0.01 seconds |
 | 50-51 | ~200 - ~2000 | Unknown | Seems to be a randomly rapidly changing Value, need to investigate. |
 | 52-53 | -32767 - +32767 | Rapidly Changing Value | Likely tracks a state |
-| 54-55 | 0 or 1 | Rapidly switching between 1 and 0 | Likely tracks a state |
+| **54-55** | **0 or 1** | **Rapidly switching between 1 and 0 | Likely an Index Value** |
 | 56-57 | -32767 - +32767 | Random Value |
-| 58-59 | -32767 - +32767 | Counter Value | Increments every 0.1 seconds|
+| 58-59 | -32767 - +32767 | Counter Value | Increments every 0.1 seconds |
 | 60-61 | -9000 - +9000 | Pitch Up/Down | Up in any direction is positive, straight up is 9000, down in any direction is negative |
 | 62-63 | -9000 - +9000 | Roll Left/Right | Roll Left/Right in any direction, left -9000, right +9000, up is 0 down is 0.  |
 | 64-65 | -9000 - +9000 | Headset Upright | Negative when you look up further than 90 degrees or look down and behind. 9000 when straight in any direction.|
@@ -39,7 +39,7 @@ These values are stored in 24 byte offsets. Each block of 24 is a complete set o
 | 72-73 | +32767 - -32767 | Timer Value | Decrements at 0.01 Seconds
 | 74-75 | +32767 - -32767 | Rapid Numbers | Seems to be a randomly rapidly changing Value, need to investigate. (might be part of 72-73) |
 | 76-77 | +32767 - -32767 | Rapid Numbers | Seems to be a randomly rapidly changing Value, need to investigate. (might be part of 74-75) |
-| 78-79 | 0 or 1 | Rapidly switching between 1 and 0 | Likely tracks a state |
+| 78-79 | 0 or 1 | Rapidly switching between 1 and 0 | Likely an Index Value |
 | 80-81 | +32767 - -32767 | Rapid Numbers | Unknown | Need Further Testing |
 | 82-83 | +32767 - -32767 | Rapid Numbers | Unknown | Need Further Testing |
 | 84-85 | -9000 - +9000 | Pitch Up/Down | Down is -9000 Up is 9000 straight in any direction is 0 |
