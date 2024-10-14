@@ -42,9 +42,9 @@ These values are populated by sending interrupt requests to interface 8 on the h
 | 84-85 | -9000 - +9000 | Pitch Up/Down | Down is -9000 Up is 9000 straight in any direction is 0 |
 | 86-87 | -9000 - +9000 | Roll Left/Right | Left is -9000 right is +9000 straight in any direction is 0 |
 | 88-89 | -9000 - +9000 | Orientation | Roll Left is Zero, Roll Right is Zero, Look Up is Zero, Look Down is Zero, Straight in any direction is 9000 |
-| 90-91 | Roll Accel | Measures Roll Left/Roll Right Acceleration. |
-| 92-93 | Pitch Accel | Measures Up/Down Pitch Acceleration. |
-| 94-95 | Yaw Accel | Measures Left/Right Turn Acceleration. |
+| 90-91 | -9000 - +9000 | Roll Accel | Measures Roll Left/Roll Right Acceleration. Fast Left -9000 Fast right 9000|
+| 92-93 | -9000 - +9000 | Pitch Accel | Measures Up/Down Pitch Acceleration. Fast Up -9000 Fast Down +9000|
+| 94-95 | -9000 - +9000 | Yaw Accel | Measures Left/Right Turn Acceleration. Fast left +9000 Fast Right -9000|
 | 96-97 | Unknown | Test |
 | 98-99 | Unknown | Test |
 | 100-101 | Unknown | Test |
