@@ -2,14 +2,15 @@
 
 These values are populated by sending interrupt requests to interface 8 on the headset. The headset returns a hex string which is then broken up into an array. Values seem to be 16-bit unsigned Integers. from -9000 to +9000.
 
+## Button Values
 |Location | Description | Purpose/Notes |
 |---|---|---|
-|**Button Values**|
 | 0 | Video In | Tracks if the headset is Receiving Video Input | 
 | 1 | Head | Tracks if the headset is on your Head or not |
 | 2 | Button | Tracks if the headset button is pressed |
 |---|---|---|
 
+## Axis/Accelerometer Values
 |Location | Description | Purpose/Notes |
 |---|---|---|
 | 32-33 | Unknown | Test |
