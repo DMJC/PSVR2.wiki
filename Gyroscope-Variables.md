@@ -47,8 +47,8 @@ These values are populated by sending interrupt requests to interface 8 on the h
 | 94-95 | -9000 - +9000 | Yaw Accel | Measures Left/Right Turn Acceleration. Fast left +9000 Fast Right -9000|
 | 96-97 | +32767 - -32767 | Counter Value | Decrements every 0.01s |
 | 98-99 | +32767 - -32767 | Rapid Numbers | Rapid Random numbers, might be connected to 96-97 |
-| 100-101 | Unknown | Test |
-| 102-103 | Unknown | Test |
+| 100-101 | +32767 - -32767 | Rapid Numbers | Rapid Random numbers, might be connected to 98-99 |
+| 102-103 | 0 or 1 | Rapidly switching between 1 and 0 | Likely tracks a state |
 | 104-105 | Unknown | Test |
 | 106-107 | Unknown | Test |
 | 108-109 | Pitch Value | Test |
