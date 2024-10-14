@@ -34,11 +34,11 @@ These values are populated by sending interrupt requests to interface 8 on the h
 | 68-69 | -9000 - +9000 | Accel Pitch | Tracks Acceleration of Pitch Change |
 | 70-71 | -9000 - +9000 | Accel Yaw Left/Right | Tracks Acceleration of Yaw Left/Right |
 | 72-73 | +32767 - -32767 | Timer Value | Decrements at 0.01 Seconds
-| 74-75 | Rapid Numbers | Seems to be a randomly rapidly changing Value, need to investigate. (might be part of 72-73) |
-| 76-77 | Rapid Numbers | Seems to be a randomly rapidly changing Value, need to investigate. (might be part of 74-75) |
+| 74-75 | +32767 - -32767 | Rapid Numbers | Seems to be a randomly rapidly changing Value, need to investigate. (might be part of 72-73) |
+| 76-77 | +32767 - -32767 | Rapid Numbers | Seems to be a randomly rapidly changing Value, need to investigate. (might be part of 74-75) |
 | 78-79 | 0 or 1 | Rapidly switching between 1 and 0 | Likely tracks a state |
-| 80-81 | Rapid Numbers | Unknown | Need Further Testing |
-| 82-83 | Rapid Numbers | Unknown | Need Further Testing |
+| 80-81 | +32767 - -32767 | Rapid Numbers | Unknown | Need Further Testing |
+| 82-83 | +32767 - -32767 | Rapid Numbers | Unknown | Need Further Testing |
 | 84-85 | Pitch Up/Down | Test |
 | 86-87 | Roll Left/Right | Test |
 | 88-89 | Roll Upside/Down | Test |
