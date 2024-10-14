@@ -8,7 +8,6 @@ These values are populated by sending interrupt requests to interface 8 on the h
 | 0 | 0 or 1 (1 is on) | Video In | Tracks if the headset is Receiving Video Input | 
 | 1 | 0 or 1 (1 is on) | Head | Tracks if the headset is on your Head or not |
 | 2 | 0 or 1 (1 is on) | Button | Tracks if the headset button is pressed |
-|---|---|---|---|
 
 ## Axis/Accelerometer Values
 |Location | Description | Purpose/Notes |
