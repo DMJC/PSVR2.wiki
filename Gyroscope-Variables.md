@@ -13,7 +13,7 @@ These values are populated by sending interrupt requests to interface 8 on the h
 |Location | Description | Purpose/Notes |
 |---|---|---|
 | 32-33 | Unknown | Test |
-| 34-35 | Timer Value | Test |
+| 34-35 | 9000 | Timer Value | Increments every 0.1 seconds |
 | 36-37 | -9000 - +9000 | Pitch Up/Down | Up is Positive Down is Negative |
 | 38-39 | -9000 - +9000 | Roll Left/Right | Left is Negative, Right is positive. |
 | 40-41 | Zero Value | Test |
