@@ -49,8 +49,8 @@ These values are populated by sending interrupt requests to interface 8 on the h
 | 98-99 | +32767 - -32767 | Rapid Numbers | Rapid Random numbers, might be connected to 96-97 |
 | 100-101 | +32767 - -32767 | Rapid Numbers | Rapid Random numbers, might be connected to 98-99 |
 | 102-103 | 0 or 1 | Rapidly switching between 1 and 0 | Likely tracks a state |
-| 104-105 | Unknown | Test |
-| 106-107 | Unknown | Test |
+| 104-105 | +32767 - -32767 | Rapid Numbers | Rapid Random numbers could be a fast countdown|
+| 106-107 | +32767 - -32767 | Rapid Decrementer | Counting down at a fast rate. |
 | 108-109 | Pitch Value | Test |
 | 110-111 | Roll Value | Test |
 | 112-113 | Roll Value | Test |
