@@ -1,6 +1,6 @@
 # Headset Gyroscope Variables
 
-These values are populated by sending interrupt requests to interface 8 on the headset. The headset returns a hex string which is then broken up into an array. Values seem to be 16-bit unsigned Integers. form -9000 to +9000.
+These values are populated by sending interrupt requests to interface 8 on the headset. The headset returns a hex string which is then broken up into an array. Values seem to be 16-bit unsigned Integers. from -9000 to +9000.
 
 |Location | Description | Purpose/Notes |
 |---|---|---|
