@@ -31,9 +31,9 @@ These values are populated by sending interrupt requests to interface 8 on the h
 | 78-79 | Unknown | Test |
 | 80-81 | Unknown | Test |
 | 82-83 | Unknown | Test |
-| 84-85 | Unknown | Test |
-| 86-87 | Unknown | Test |
-| 88-89 | Unknown | Test |
+| 84-85 | Pitch Up/Down | Test |
+| 86-87 | Roll Left/Right | Test |
+| 88-89 | Roll Upside/Down | Test |
 | 90-91 | Roll Accel | Measures Roll Left/Roll Right Acceleration. |
 | 92-93 | Pitch Accel | Measures Up/Down Pitch Acceleration. |
 | 94-95 | Yaw Accel | Measures Left/Right Turn Acceleration. |
