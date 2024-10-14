@@ -30,9 +30,9 @@ These values are populated by sending interrupt requests to interface 8 on the h
 | 60-61 | -9000 - +9000 | Pitch Up/Down | Up in any direction is positive, straight up is 9000, down in any direction is negative |
 | 62-63 | -9000 - +9000 | Roll Left/Right | Roll Left/Right in any direction, left -9000, right +9000, up is 0 down is 0.  |
 | 64-65 | -9000 - +9000 | Headset Upright | Negative when you look up further than 90 degrees or look down and behind. 9000 when straight in any direction.|
-| 66-67 | 0 | Static Value of 0 | Likely tracks a state or end of group |
-| 68-69 | Accel Pitch | Tracks Acceleration of Pitch Change |
-| 70-71 | Accel Yaw Left/Right | Tracks Acceleration of Yaw Left/Right |
+| 66-67 | -9000 - +9000 | Accel Roll | Tracks acceleration of Roll Left/Right in any Direction. |
+| 68-69 | -9000 - +9000 | Accel Pitch | Tracks Acceleration of Pitch Change |
+| 70-71 | -9000 - +9000 | Accel Yaw Left/Right | Tracks Acceleration of Yaw Left/Right |
 | 72-73 | Counter | Increments |
 | 74-75 | Static Value of 0 | Likely tracks a state or end of group |
 | 76-77 | Counter Fast | Increments quickly |
