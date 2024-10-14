@@ -39,7 +39,7 @@ These values are populated by sending interrupt requests to interface 8 on the h
 | 78-79 | 0 or 1 | Rapidly switching between 1 and 0 | Likely tracks a state |
 | 80-81 | +32767 - -32767 | Rapid Numbers | Unknown | Need Further Testing |
 | 82-83 | +32767 - -32767 | Rapid Numbers | Unknown | Need Further Testing |
-| 84-85 | Pitch Up/Down | Test |
+| 84-85 | -9000 - +9000| Pitch Up/Down | Down is -9000 Up is 9000 straight in any direction is 0 |
 | 86-87 | Roll Left/Right | Test |
 | 88-89 | Roll Upside/Down | Test |
 | 90-91 | Roll Accel | Measures Roll Left/Roll Right Acceleration. |
