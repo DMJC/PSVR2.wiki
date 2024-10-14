@@ -33,7 +33,7 @@ These values are populated by sending interrupt requests to interface 8 on the h
 | 66-67 | -9000 - +9000 | Accel Roll | Tracks acceleration of Roll Left/Right in any Direction. |
 | 68-69 | -9000 - +9000 | Accel Pitch | Tracks Acceleration of Pitch Change |
 | 70-71 | -9000 - +9000 | Accel Yaw Left/Right | Tracks Acceleration of Yaw Left/Right |
-| 72-73 | Counter | Increments |
+| 72-73 | +32767 - -32767 | Timer Value | Decrements at 0.01 Seconds
 | 74-75 | Static Value of 0 | Likely tracks a state or end of group |
 | 76-77 | Counter Fast | Increments quickly |
 | 78-79 | Unknown | Test |
