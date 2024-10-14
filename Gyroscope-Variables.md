@@ -34,22 +34,22 @@ These values are populated by sending interrupt requests to interface 8 on the h
 | 84-85 | Unknown | Test |
 | 86-87 | Unknown | Test |
 | 88-89 | Unknown | Test |
-| 90-91 | Unknown | Test |
-| 92-93 | Unknown | Test |
-| 94-95 | Unknown | Test |
+| 90-91 | Roll Accel | Measures Roll Left/Roll Right Acceleration. |
+| 92-93 | Pitch Accel | Measures Up/Down Pitch Acceleration. |
+| 94-95 | Yaw Accel | Measures Left/Right Turn Acceleration. |
 | 96-97 | Unknown | Test |
 | 98-99 | Unknown | Test |
 | 100-101 | Unknown | Test |
 | 102-103 | Unknown | Test |
 | 104-105 | Unknown | Test |
 | 106-107 | Unknown | Test |
-| 108-109 | Unknown | Test |
-| 110-111 | Unknown | Test |
-| 112-113 | Unknown | Test |
-| 114-115 | Unknown | Test |
-| 116-117 | Unknown | Test |
-| 118-119 | Unknown | Test |
-| 120-121 | Unknown | Test |
+| 108-109 | Pitch Value | Test |
+| 110-111 | Roll Value | Test |
+| 112-113 | Roll Value | Test |
+| 114-115 | Accel Value | Test |
+| 116-117 | Accel Value | Test |
+| 118-119 | Accel Value | Test |
+| 120-121 | Incrementer | Test |
 | 122-123 | Unknown | Test |
 | 124-125 | Unknown | Test |
 | 126-127 | Unknown | Test |
