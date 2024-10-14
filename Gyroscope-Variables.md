@@ -46,7 +46,7 @@ These values are populated by sending interrupt requests to interface 8 on the h
 | 92-93 | -9000 - +9000 | Pitch Accel | Measures Up/Down Pitch Acceleration. Fast Up -9000 Fast Down +9000|
 | 94-95 | -9000 - +9000 | Yaw Accel | Measures Left/Right Turn Acceleration. Fast left +9000 Fast Right -9000|
 | 96-97 | +32767 - -32767 | Counter Value | Decrements every 0.01s |
-| 98-99 | Unknown | Test |
+| 98-99 | +32767 - -32767 | Rapid Numbers | Rapid Random numbers, might be connected to 96-97 |
 | 100-101 | Unknown | Test |
 | 102-103 | Unknown | Test |
 | 104-105 | Unknown | Test |
