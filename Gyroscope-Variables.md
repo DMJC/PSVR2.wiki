@@ -21,7 +21,7 @@ These values are populated by sending interrupt requests to interface 8 on the h
 | 42-43 | -9000 - +9000 | Accel Roll | Left is -ve Right is +ve, Measures speed of change |
 | 44-45 | -9000 - +9000 | Accel Pitch | Up is -ve down is +ve, Measures speed of change. |
 | 46-47 | -9000 - +9000 | Accel Left/Right | Left is +ve Right is -ve Measures speed of change |
-| 48-49 | Counter Value | Decrements | |
+| 48-49 | Counter Value | -9000 - +9000| Increments every 0.01 seconds |
 | 50-51 | Unknown | Test |
 | 52-53 | Static Value of 1 | Likely tracks a state |
 | 54-55 | Unknown Value | Test |
