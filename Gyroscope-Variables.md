@@ -27,7 +27,7 @@ These values are stored in 24 byte offsets. Each block of 24 is a complete set o
 | 48-49 | -9000 - +9000| Timer Value | Increments every 0.01 seconds |
 | 50-51 | ~200 - ~2000 | Unknown | Seems to be a randomly rapidly changing Value, need to investigate. |
 | 52-53 | -32767 - +32767 | Rapidly Changing Value | Likely tracks a state |
-| **54-55** | **0 or 1** | **Rapidly switching between 1 and 0** | **Likely an Index Value** |
+| **54-55** | **0 or 1** | **Rapidly switching between 1 and 0** | **Likely an Index Value - First Repeat** |
 | 56-57 | -32767 - +32767 | Random Value |
 | 58-59 | -32767 - +32767 | Counter Value | Increments every 0.1 seconds |
 | 60-61 | -9000 - +9000 | Pitch Up/Down | Up in any direction is positive, straight up is 9000, down in any direction is negative |
@@ -39,7 +39,7 @@ These values are stored in 24 byte offsets. Each block of 24 is a complete set o
 | 72-73 | +32767 - -32767 | Timer Value | Decrements at 0.01 Seconds
 | 74-75 | +32767 - -32767 | Rapid Numbers | Seems to be a randomly rapidly changing Value, need to investigate. (might be part of 72-73) |
 | 76-77 | +32767 - -32767 | Rapid Numbers | Seems to be a randomly rapidly changing Value, need to investigate. (might be part of 74-75) |
-| 78-79 | 0 or 1 | Rapidly switching between 1 and 0 | Likely an Index Value |
+| **78-79** | **0 or 1** | **Rapidly switching between 1 and 0** | **Likely an Index Value - Second Repeat** |
 | 80-81 | +32767 - -32767 | Rapid Numbers | Unknown | Need Further Testing |
 | 82-83 | +32767 - -32767 | Rapid Numbers | Unknown | Need Further Testing |
 | 84-85 | -9000 - +9000 | Pitch Up/Down | Down is -9000 Up is 9000 straight in any direction is 0 |
@@ -51,7 +51,7 @@ These values are stored in 24 byte offsets. Each block of 24 is a complete set o
 | 96-97 | +32767 - -32767 | Counter Value | Decrements every 0.01s |
 | 98-99 | +32767 - -32767 | Rapid Numbers | Rapid Random numbers, might be connected to 96-97 |
 | 100-101 | +32767 - -32767 | Rapid Numbers | Rapid Random numbers, might be connected to 98-99 |
-| 102-103 | 0 or 1 | Rapidly switching between 1 and 0 | Likely tracks a state |
+| *102-103* | **0 or 1** | **Rapidly switching between 1 and 0** | **Likely an Index Value - Third Repeat** |
 | 104-105 | +32767 - -32767 | Rapid Numbers | Rapid Random numbers could be a fast countdown|
 | 106-107 | +32767 - -32767 | Rapid Decrementer | Counting down at a fast rate. |
 | 108-109 | Pitch Value | Test |
