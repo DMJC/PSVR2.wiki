@@ -5,9 +5,9 @@ These values are populated by sending interrupt requests to interface 8 on the h
 ## Button Values
 |Location | Values/Range | Description | Purpose/Notes |
 |---|---|---|---|
-| 0 | 0 or 1 | Video In | Tracks if the headset is Receiving Video Input | 
-| 1 | 0 or 1 | Head | Tracks if the headset is on your Head or not |
-| 2 | 0 or 1 | Button | Tracks if the headset button is pressed |
+| 0 | 0 or 1 (1 is on) | Video In | Tracks if the headset is Receiving Video Input | 
+| 1 | 0 or 1 (1 is on) | Head | Tracks if the headset is on your Head or not |
+| 2 | 0 or 1 (1 is on) | Button | Tracks if the headset button is pressed |
 |---|---|---|---|
 
 ## Axis/Accelerometer Values
