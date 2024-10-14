@@ -9,6 +9,9 @@ These values are populated by sending interrupt requests to interface 8 on the h
 | 1 | 0 or 1 (1 is on) | Head | Tracks if the headset is on your Head or not |
 | 2 | 0 or 1 (1 is on) | Button | Tracks if the headset button is pressed |
 
+
+These values are stored in 24 byte offsets. Each block of 24 is a complete set of sensor data. The system likely averages the data points.
+
 ## Axis/Accelerometer Values
 |Location | Values/Range | Description | Purpose/Notes |
 |---|---|---|---|
