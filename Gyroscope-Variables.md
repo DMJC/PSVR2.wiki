@@ -10,7 +10,7 @@ These values are populated by sending interrupt requests to interface 8 on the h
 | 2 | 0 or 1 (1 is on) | Button | Tracks if the headset button is pressed |
 
 ## Axis/Accelerometer Values
-|Location | Description | Purpose/Notes |
+|Location | Values/Range | Description | Purpose/Notes |
 |---|---|---|
 | 32-33 | Unknown | Test |
 | 34-35 | -9000 - +9000 | Timer Value | Increments every 0.1 seconds |
