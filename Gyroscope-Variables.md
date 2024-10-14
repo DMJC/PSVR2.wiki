@@ -3,11 +3,12 @@
 |Location | Description | Purpose/Notes |
 |---|---|---|
 | 32-33 | Unknown | Test |
-| 34-35 | Unknown | Test |
-| 36-37 | Unknown | Test |
-| 38-39 | Unknown | Test |
-| 40-41 | Unknown | Test |
-| 42-43 | Unknown | Test |
+| 34-35 | Timer Value | Test |
+| 36-37 | Pitch Up/Down | Test |
+| 38-39 | Roll Left/Right | Test |
+| 40-41 | Zero Value | Test |
+|Acceleration Values|
+| 42-43 | Accel | Test |
 | 44-45 | Unknown | Test |
 | 46-47 | Unknown | Test |
 | 48-49 | Unknown | Test |
