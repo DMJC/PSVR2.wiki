@@ -7,25 +7,25 @@
 | 36-37 | Pitch Up/Down | Test |
 | 38-39 | Roll Left/Right | Test |
 | 40-41 | Zero Value | Test |
-|Acceleration Values|
+|**Acceleration Values**|
 | 42-43 | Accel | Test |
 | 44-45 | Unknown | Test |
 | 46-47 | Unknown | Test |
-| 48-49 | Unknown | Test |
+| 48-49 | Counter Value | Decrements |
 | 50-51 | Unknown | Test |
-| 52-53 | Unknown | Test |
-| 54-55 | Unknown | Test |
-| 56-57 | Unknown | Test |
-| 58-59 | Unknown | Test |
-| 60-61 | Unknown | Test |
-| 62-63 | Unknown | Test |
-| 64-65 | Unknown | Test |
-| 66-67 | Unknown | Test |
-| 68-69 | Unknown | Test |
-| 70-71 | Unknown | Test |
-| 72-73 | Unknown | Test |
-| 74-75 | Unknown | Test |
-| 76-77 | Unknown | Test |
+| 52-53 | Static Value of 1 | Likely tracks a state |
+| 54-55 | Unknown Value | Test |
+| 56-57 | Unknown Value | Test |
+| 58-59 | Counter Value | Decrements |
+| 60-61 | Pitch up/Down | Test |
+| 62-63 | Roll Left/Right | Test |
+| 64-65 | Looking Up/Back | Negative when you look up further than 90 degrees |
+| 66-67 | Static Value of 0 | Likely tracks a state or end of group |
+| 68-69 | Accel Pitch | Tracks Acceleration of Pitch Change |
+| 70-71 | Accel Yaw Left/Right | Tracks Acceleration of Yaw Left/Right |
+| 72-73 | Counter | Increments |
+| 74-75 | Static Value of 0 | Likely tracks a state or end of group |
+| 76-77 | Counter Fast | Increments quickly |
 | 78-79 | Unknown | Test |
 | 80-81 | Unknown | Test |
 | 82-83 | Unknown | Test |
