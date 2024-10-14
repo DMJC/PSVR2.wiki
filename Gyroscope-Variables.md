@@ -45,7 +45,7 @@ These values are populated by sending interrupt requests to interface 8 on the h
 | 90-91 | -9000 - +9000 | Roll Accel | Measures Roll Left/Roll Right Acceleration. Fast Left -9000 Fast right 9000|
 | 92-93 | -9000 - +9000 | Pitch Accel | Measures Up/Down Pitch Acceleration. Fast Up -9000 Fast Down +9000|
 | 94-95 | -9000 - +9000 | Yaw Accel | Measures Left/Right Turn Acceleration. Fast left +9000 Fast Right -9000|
-| 96-97 | Unknown | Test |
+| 96-97 | +32767 - -32767 | Counter Value | Decrements every 0.01s |
 | 98-99 | Unknown | Test |
 | 100-101 | Unknown | Test |
 | 102-103 | Unknown | Test |
