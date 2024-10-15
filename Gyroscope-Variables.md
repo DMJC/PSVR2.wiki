@@ -10,7 +10,7 @@ These values are populated by sending interrupt requests to interface 8 on the h
 | 2 | 0 or 1 (1 is on) | Button | Tracks if the headset button is pressed |
 
 
-These values are stored in 24 byte offsets. Each block of 24 is a complete set of sensor data. There are 4 sets of sample data in a standard 155 byte array. The system likely averages the data points. The 
+These values are stored in 24 byte offsets. Each block of 24 is a complete set of sensor data. There are 4 sets of sample data in a standard 155 byte array. The system likely averages the data points. When printed out a pattern emerges on the 0/1 rapid switching variables they print out as 0 1 0 1. The dataset is repeated.
 
 ## Axis/Accelerometer Values
 |Location | Values/Range | Description | Purpose/Notes |
