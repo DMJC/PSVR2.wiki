@@ -1,0 +1,1 @@
+I believe SLAM Tracking data is being communicated over the interface 9 USB interface, I have found data which changes when you move/tilt etc the headset on that port. I have been unable to decode the exact format of the data, but I have found variables which look like counters and movement gauges.
